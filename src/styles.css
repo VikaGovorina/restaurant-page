@@ -1,0 +1,21 @@
+
+.btn-nav {
+    color: white;
+    background-color: #FAA5DE;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    padding: 10px 40px;
+    font-size: 15px;
+}
+
+.btn-nav:hover {
+    color: #FAA5DE;
+    background-color: white;
+    border: 1px solid #FAA5DE;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}

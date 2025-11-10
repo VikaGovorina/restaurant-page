@@ -1,0 +1,13 @@
+
+.par {
+    font-size: 30px;
+    color: #fa73bf;
+    font-weight: bold;
+}
+
+.contact-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

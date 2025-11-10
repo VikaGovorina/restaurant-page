@@ -1,0 +1,45 @@
+
+.logo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-img {
+    width: auto;
+    height: 50px;
+}   
+
+.logo p {
+    color: #fa73bf;
+    font-size: 35px;
+}
+
+.btns {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btns > * {
+    color: white;
+    background-color: #FAA5DE;
+    border: none;
+    border-radius: 20px;
+    padding: 13px 35px;
+    font-size: 15px;
+}
+.btns > *:hover {
+    color: #FAA5DE;
+    background-color: white;
+    border: 1px solid #FAA5DE;
+}
+
+.info {
+    background-color: #FCEBF8;
+    box-sizing: border-box;
+    margin: 40px 80px;
+    padding: 40px 100px;
+    border-radius: 30px;
+}
